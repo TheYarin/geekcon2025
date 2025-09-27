@@ -1,0 +1,46 @@
+# Custom bashrc for GeekCon 2025 development environment
+
+# Default bashrc content
+if [ -f /etc/bash.bashrc ]; then
+    . /etc/bash.bashrc
+fi
+
+# Node.js and npm aliases
+alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+alias ..='cd ..'
+alias ...='cd ../..'
+
+# Development shortcuts
+alias dev='npm run dev'
+alias start='npm start'
+alias build='npm run build'
+alias test='npm test'
+
+# Git shortcuts
+alias gs='git status'
+alias ga='git add'
+alias gc='git commit'
+alias gp='git push'
+alias gl='git log --oneline'
+
+# Project-specific shortcuts
+alias frontend='cd frontend && npm run dev'
+alias backend='cd backend && npm run dev'
+alias full='concurrently "npm run dev:frontend" "npm run dev:backend"'
+
+# Environment setup
+export NODE_ENV=development
+export PATH="$PATH:/home/node/.npm-global/bin"
+
+# Welcome message
+echo "🎹 GeekCon 2025 - Keyboard Sound Instrument Development Environment"
+echo "📁 Project: Real-time multi-client keyboard-to-sound instrument"
+echo "🛠️  Tech Stack: Node.js + Express + Vite + WebSockets"
+echo ""
+echo "Quick commands:"
+echo "  dev     - Run development server"
+echo "  build   - Build for production"
+echo "  full    - Run both frontend and backend concurrently"
+echo ""

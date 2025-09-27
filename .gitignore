@@ -1,0 +1,74 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
+backend.log
+frontend.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env*
+!.env.example
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+
+# Vite
+.vite/
+vite.config.js.timestamp-*
+
+# Cache directories
+.cache/
+.npm/
+.eslintcache
+.stylelintcache
+
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output/
+
+# Uploaded files (user-generated audio)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+.temp/
+
+# Package manager files (keep package-lock.json)
+yarn.lock
+pnpm-lock.yaml
+.yarn-integrity
+
+# Backup files
+*.bak
+*.backup
+*.old

@@ -1,0 +1,426 @@
+{
+  "combos": [
+    {
+      "id": "3506be33-fdd4-4fbd-bf71-64cd5640c428",
+      "layout_id": "default-layout",
+      "sequence": [
+        {
+          "code": "KeyT",
+          "timestamp": 1758227731094
+        },
+        {
+          "code": "KeyT",
+          "timestamp": 1758227731272
+        },
+        {
+          "code": "KeyT",
+          "timestamp": 1758227731430
+        }
+      ],
+      "timing_window_ms": 200,
+      "sound_id": "cc525fe7-0f98-4106-af00-3bce09447816",
+      "created_at": "2025-09-18T20:35:33.804Z",
+      "updated_at": "2025-09-18T20:35:33.804Z"
+    },
+    {
+      "id": "e9e9ce09-2000-4f71-8212-0ba553afa40e",
+      "layout_id": "default-layout",
+      "sequence": [
+        {
+          "code": "KeyF",
+          "timestamp": 1758229050888
+        },
+        {
+          "code": "KeyF",
+          "timestamp": 1758229051051
+        },
+        {
+          "code": "KeyF",
+          "timestamp": 1758229051203
+        }
+      ],
+      "timing_window_ms": 200,
+      "sound_id": "62059753-cbe7-4823-9544-0a953188f29a",
+      "created_at": "2025-09-18T20:57:34.657Z",
+      "updated_at": "2025-09-18T20:57:34.657Z"
+    },
+    {
+      "id": "909b2bf6-0e1b-401d-8941-ca28d2b0c07b",
+      "layout_id": "174ea0c8-1057-415c-9cea-60cd7a68b9f4",
+      "sequence": [
+        {
+          "keys": [
+            "ControlLeft",
+            "KeyF"
+          ],
+          "timestamp": 1758232395253
+        },
+        {
+          "keys": [
+            "KeyG"
+          ],
+          "timestamp": 1758232395715
+        }
+      ],
+      "timing_window_ms": 1000,
+      "sound_id": "cc525fe7-0f98-4106-af00-3bce09447816",
+      "created_at": "2025-09-18T21:53:18.388Z",
+      "updated_at": "2025-09-18T21:53:18.388Z"
+    },
+    {
+      "id": "0fc594e8-ba26-4753-8c6c-4e98f34422b0",
+      "layout_id": "default-layout",
+      "sequence": [
+        {
+          "keys": [
+            "ShiftLeft",
+            "KeyF"
+          ],
+          "timestamp": 1758237575702
+        },
+        {
+          "keys": [
+            "KeyG"
+          ],
+          "timestamp": 1758237577011
+        },
+        {
+          "keys": [
+            "ShiftLeft",
+            "KeyF"
+          ],
+          "timestamp": 1758237577453
+        }
+      ],
+      "timing_window_ms": 1000,
+      "sound_id": "62059753-cbe7-4823-9544-0a953188f29a",
+      "combo_type": "mixed",
+      "created_at": "2025-09-18T23:19:42.759Z",
+      "updated_at": "2025-09-18T23:19:42.759Z"
+    },
+    {
+      "id": "62da3b5f-a814-4810-ba4c-98fcb9d5b5b0",
+      "layout_id": "default-layout",
+      "sequence": [
+        {
+          "keys": [
+            "ArrowRight"
+          ],
+          "timestamp": 1758281921686
+        },
+        {
+          "keys": [
+            "ArrowRight"
+          ],
+          "timestamp": 1758281922036
+        },
+        {
+          "keys": [
+            "ArrowRight"
+          ],
+          "timestamp": 1758281922406
+        },
+        {
+          "keys": [
+            "ArrowRight"
+          ],
+          "timestamp": 1758281922728
+        },
+        {
+          "keys": [
+            "ArrowRight"
+          ],
+          "timestamp": 1758281923252
+        }
+      ],
+      "timing_window_ms": 4000,
+      "sound_id": "1dc4d878-a3b9-4424-aedc-a8ac7ce702b6",
+      "combo_type": "mixed",
+      "created_at": "2025-09-19T11:38:47.088Z",
+      "updated_at": "2025-09-19T11:38:47.088Z"
+    },
+    {
+      "id": "a524e0f0-ebf8-4597-810f-6522a37e91a6",
+      "layout_id": "0dda6878-0a4e-491f-8c24-a1ae2ae546ea",
+      "sequence": [
+        {
+          "keys": [
+            "gamepad:7"
+          ],
+          "timestamp": 1758365574313
+        },
+        {
+          "keys": [
+            "gamepad:6"
+          ],
+          "timestamp": 1758365575462
+        },
+        {
+          "keys": [
+            "gamepad:0"
+          ],
+          "timestamp": 1758365577695
+        },
+        {
+          "keys": [
+            "gamepad:2"
+          ],
+          "timestamp": 1758365578411
+        }
+      ],
+      "timing_window_ms": 4000,
+      "sound_id": "172d65e2-df18-4190-bc53-3f70161a0ad8",
+      "combo_type": "mixed",
+      "created_at": "2025-09-20T10:53:09.241Z",
+      "updated_at": "2025-09-20T10:53:09.241Z"
+    },
+    {
+      "id": "b9328e78-8bcd-4de8-9460-3f38d3c5524e",
+      "layout_id": "0dda6878-0a4e-491f-8c24-a1ae2ae546ea",
+      "sequence": [
+        {
+          "keys": [
+            "gamepad:7"
+          ],
+          "timestamp": 1758365604206
+        },
+        {
+          "keys": [
+            "gamepad:2"
+          ],
+          "timestamp": 1758365605271
+        },
+        {
+          "keys": [
+            "gamepad:7"
+          ],
+          "timestamp": 1758365606753
+        },
+        {
+          "keys": [
+            "gamepad:2"
+          ],
+          "timestamp": 1758365607570
+        },
+        {
+          "keys": [
+            "gamepad:7"
+          ],
+          "timestamp": 1758365608369
+        },
+        {
+          "keys": [
+            "gamepad:2"
+          ],
+          "timestamp": 1758365609034
+        }
+      ],
+      "timing_window_ms": 4000,
+      "sound_id": "50d60c19-6f19-44f7-8bd0-3f76d865a9b0",
+      "combo_type": "mixed",
+      "created_at": "2025-09-20T10:53:36.253Z",
+      "updated_at": "2025-09-20T10:53:36.253Z"
+    },
+    {
+      "id": "cdfafd4a-212e-4643-8053-302f70c2247c",
+      "layout_id": "0dda6878-0a4e-491f-8c24-a1ae2ae546ea",
+      "sequence": [
+        {
+          "keys": [
+            "gamepad:1"
+          ],
+          "timestamp": 1758365634363
+        },
+        {
+          "keys": [
+            "gamepad:0"
+          ],
+          "timestamp": 1758365634913
+        },
+        {
+          "keys": [
+            "gamepad:3"
+          ],
+          "timestamp": 1758365635529
+        },
+        {
+          "keys": [
+            "gamepad:7"
+          ],
+          "timestamp": 1758365636046
+        },
+        {
+          "keys": [
+            "gamepad:1"
+          ],
+          "timestamp": 1758365637827
+        },
+        {
+          "keys": [
+            "gamepad:0"
+          ],
+          "timestamp": 1758365638377
+        },
+        {
+          "keys": [
+            "gamepad:3"
+          ],
+          "timestamp": 1758365638893
+        }
+      ],
+      "timing_window_ms": 6000,
+      "sound_id": "8c2f582a-7776-4c9d-acb1-6b83b33499ca",
+      "combo_type": "mixed",
+      "created_at": "2025-09-20T10:54:07.716Z",
+      "updated_at": "2025-09-20T10:54:07.716Z"
+    },
+    {
+      "id": "6893c10d-1a18-4237-b82f-82af47edfbba",
+      "layout_id": "0dda6878-0a4e-491f-8c24-a1ae2ae546ea",
+      "sequence": [
+        {
+          "keys": [
+            "gamepad:3"
+          ],
+          "timestamp": 1758365932363
+        },
+        {
+          "keys": [
+            "gamepad:1"
+          ],
+          "timestamp": 1758365932830
+        },
+        {
+          "keys": [
+            "gamepad:0"
+          ],
+          "timestamp": 1758365933163
+        },
+        {
+          "keys": [
+            "gamepad:2"
+          ],
+          "timestamp": 1758365933446
+        }
+      ],
+      "timing_window_ms": 6000,
+      "sound_id": "1be737b5-80a6-4fd7-8256-dbded0fe16a4",
+      "combo_type": "mixed",
+      "created_at": "2025-09-20T10:58:58.853Z",
+      "updated_at": "2025-09-20T10:58:58.853Z"
+    },
+    {
+      "id": "0ca3fe6e-1377-4f7d-8b15-ddba4090c566",
+      "layout_id": "0dda6878-0a4e-491f-8c24-a1ae2ae546ea",
+      "sequence": [
+        {
+          "keys": [
+            "gamepad:7"
+          ],
+          "timestamp": 1758365945103
+        },
+        {
+          "keys": [
+            "gamepad:1"
+          ],
+          "timestamp": 1758365945753
+        },
+        {
+          "keys": [
+            "gamepad:7"
+          ],
+          "timestamp": 1758365946119
+        },
+        {
+          "keys": [
+            "gamepad:0"
+          ],
+          "timestamp": 1758365946585
+        },
+        {
+          "keys": [
+            "gamepad:6"
+          ],
+          "timestamp": 1758365947001
+        },
+        {
+          "keys": [
+            "gamepad:1"
+          ],
+          "timestamp": 1758365947501
+        },
+        {
+          "keys": [
+            "gamepad:6",
+            "stick:right-up"
+          ],
+          "timestamp": 1758365947917
+        },
+        {
+          "keys": [
+            "stick:right-up"
+          ],
+          "timestamp": 1758365948001
+        },
+        {
+          "keys": [
+            "gamepad:0"
+          ],
+          "timestamp": 1758365948350
+        }
+      ],
+      "timing_window_ms": 6000,
+      "sound_id": "b6dded87-63fd-4d18-991e-6443bd2bcb82",
+      "combo_type": "mixed",
+      "created_at": "2025-09-20T10:59:23.329Z",
+      "updated_at": "2025-09-20T10:59:23.329Z"
+    },
+    {
+      "id": "f7f0fd6b-e084-4d2c-bbe5-aec10490a7d7",
+      "layout_id": "0dda6878-0a4e-491f-8c24-a1ae2ae546ea",
+      "sequence": [
+        {
+          "keys": [
+            "gamepad:5"
+          ],
+          "timestamp": 1758368286444
+        },
+        {
+          "keys": [
+            "gamepad:4"
+          ],
+          "timestamp": 1758368286694
+        },
+        {
+          "keys": [
+            "gamepad:5"
+          ],
+          "timestamp": 1758368286994
+        },
+        {
+          "keys": [
+            "gamepad:4"
+          ],
+          "timestamp": 1758368287277
+        },
+        {
+          "keys": [
+            "gamepad:5"
+          ],
+          "timestamp": 1758368287527
+        },
+        {
+          "keys": [
+            "gamepad:4"
+          ],
+          "timestamp": 1758368287844
+        }
+      ],
+      "timing_window_ms": 6000,
+      "sound_id": "b79e9933-6f57-46a5-bf39-76ea02801918",
+      "combo_type": "mixed",
+      "created_at": "2025-09-20T11:38:16.163Z",
+      "updated_at": "2025-09-20T11:38:16.163Z"
+    }
+  ]
+}

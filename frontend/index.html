@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeleHelm / HumanFPV 🧑🏻🎮🤖⛑️🫡</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="header">
+            <h1>TeleHelm / HumanFPV 🧑🏻🎮🤖⛑️🫡</h1>
+            <div class="header-controls">
+                <div class="layout-switcher">
+                    <label for="layout-select">Layout:</label>
+                    <select id="layout-select">
+                        <option value="">Loading...</option>
+                    </select>
+                    <button id="new-layout-header-btn" class="header-action-btn">
+                        +
+                        <span class="header-tooltip">Create New Layout</span>
+                    </button>
+                    <button id="manage-layouts-header-btn" class="header-action-btn">
+                        ✏️
+                        <span class="header-tooltip">Manage Layouts</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Panel: Virtual Input Interface -->
+                <div class="left-panel">
+                <div class="virtual-interface">
+                    <!-- Unified Virtual Input Layout -->
+                    <div id="virtual-input-layout" class="virtual-input-layout">
+                        <!-- Keyboard Section -->
+                        <div id="virtual-keyboard" class="virtual-keyboard">
+                        <div class="keyboard-row">
+                            <div class="key" data-key="`" data-code="Backquote">`</div>
+                            <div class="key" data-key="1" data-code="Digit1">1</div>
+                            <div class="key" data-key="2" data-code="Digit2">2</div>
+                            <div class="key" data-key="3" data-code="Digit3">3</div>
+                            <div class="key" data-key="4" data-code="Digit4">4</div>
+                            <div class="key" data-key="5" data-code="Digit5">5</div>
+                            <div class="key" data-key="6" data-code="Digit6">6</div>
+                            <div class="key" data-key="7" data-code="Digit7">7</div>
+                            <div class="key" data-key="8" data-code="Digit8">8</div>
+                            <div class="key" data-key="9" data-code="Digit9">9</div>
+                            <div class="key" data-key="0" data-code="Digit0">0</div>
+                            <div class="key" data-key="-" data-code="Minus">-</div>
+                            <div class="key" data-key="=" data-code="Equal">=</div>
+                            <div class="key key-wide" data-key="Backspace" data-code="Backspace">⌫</div>
+                        </div>
+                        <div class="keyboard-row">
+                            <div class="key key-wide" data-key="Tab" data-code="Tab">Tab</div>
+                            <div class="key" data-key="q" data-code="KeyQ">Q</div>
+                            <div class="key" data-key="w" data-code="KeyW">W</div>
+                            <div class="key" data-key="e" data-code="KeyE">E</div>
+                            <div class="key" data-key="r" data-code="KeyR">R</div>
+                            <div class="key" data-key="t" data-code="KeyT">T</div>
+                            <div class="key" data-key="y" data-code="KeyY">Y</div>
+                            <div class="key" data-key="u" data-code="KeyU">U</div>
+                            <div class="key" data-key="i" data-code="KeyI">I</div>
+                            <div class="key" data-key="o" data-code="KeyO">O</div>
+                            <div class="key" data-key="p" data-code="KeyP">P</div>
+                            <div class="key" data-key="[" data-code="BracketLeft">[</div>
+                            <div class="key" data-key="]" data-code="BracketRight">]</div>
+                            <div class="key" data-key="\\" data-code="Backslash">\\</div>
+                        </div>
+                        <div class="keyboard-row">
+                            <div class="key key-wide" data-key="CapsLock" data-code="CapsLock">Caps</div>
+                            <div class="key" data-key="a" data-code="KeyA">A</div>
+                            <div class="key" data-key="s" data-code="KeyS">S</div>
+                            <div class="key" data-key="d" data-code="KeyD">D</div>
+                            <div class="key" data-key="f" data-code="KeyF">F</div>
+                            <div class="key" data-key="g" data-code="KeyG">G</div>
+                            <div class="key" data-key="h" data-code="KeyH">H</div>
+                            <div class="key" data-key="j" data-code="KeyJ">J</div>
+                            <div class="key" data-key="k" data-code="KeyK">K</div>
+                            <div class="key" data-key="l" data-code="KeyL">L</div>
+                            <div class="key" data-key=";" data-code="Semicolon">;</div>
+                            <div class="key" data-key="'" data-code="Quote">'</div>
+                            <div class="key key-wide" data-key="Enter" data-code="Enter">Enter</div>
+                        </div>
+                        <div class="keyboard-row">
+                            <div class="key key-modifier key-wide" data-key="Shift" data-code="ShiftLeft">Shift</div>
+                            <div class="key" data-key="z" data-code="KeyZ">Z</div>
+                            <div class="key" data-key="x" data-code="KeyX">X</div>
+                            <div class="key" data-key="c" data-code="KeyC">C</div>
+                            <div class="key" data-key="v" data-code="KeyV">V</div>
+                            <div class="key" data-key="b" data-code="KeyB">B</div>
+                            <div class="key" data-key="n" data-code="KeyN">N</div>
+                            <div class="key" data-key="m" data-code="KeyM">M</div>
+                            <div class="key" data-key="," data-code="Comma">,</div>
+                            <div class="key" data-key="." data-code="Period">.</div>
+                            <div class="key" data-key="/" data-code="Slash">/</div>
+                            <div class="key key-modifier key-wide" data-key="Shift" data-code="ShiftRight">Shift</div>
+                        </div>
+                        <div class="keyboard-row">
+                            <div class="key key-modifier" data-key="Control" data-code="ControlLeft">Ctrl</div>
+                            <div class="key" data-key="Meta" data-code="MetaLeft">⌘</div>
+                            <div class="key" data-key="Alt" data-code="AltLeft">Alt</div>
+                            <div class="key key-space" data-key=" " data-code="Space">Space</div>
+                            <div class="key" data-key="Alt" data-code="AltRight">Alt</div>
+                            <div class="key" data-key="Meta" data-code="MetaRight">⌘</div>
+                            <div class="key key-modifier" data-key="Control" data-code="ControlRight">Ctrl</div>
+                        </div>
+                        <div class="keyboard-row arrow-keys-row">
+                            <div class="arrow-keys-section">
+                                <div class="arrow-keys-top">
+                                    <div class="key arrow-key" data-key="ArrowUp" data-code="ArrowUp">↑</div>
+                                </div>
+                                <div class="arrow-keys-bottom">
+                                    <div class="key arrow-key" data-key="ArrowLeft" data-code="ArrowLeft">←</div>
+                                    <div class="key arrow-key" data-key="ArrowDown" data-code="ArrowDown">↓</div>
+                                    <div class="key arrow-key" data-key="ArrowRight" data-code="ArrowRight">→</div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- Gamepad Section -->
+                        <div id="virtual-gamepad" class="virtual-gamepad">
+                        <div class="gamepad-container">
+                            <div class="gamepad-left">
+                                <div class="dpad">
+                                    <div class="dpad-button" data-button="12" data-name="up">↑</div>
+                                    <div class="dpad-button" data-button="14" data-name="left">←</div>
+                                    <div class="dpad-button" data-button="15" data-name="right">→</div>
+                                    <div class="dpad-button" data-button="13" data-name="down">↓</div>
+                                </div>
+                            </div>
+                            
+                            <div class="gamepad-center">
+                                <div class="touchpad" data-button="17" data-name="touchpad">Touchpad</div>
+                            </div>
+                            
+                            <div class="gamepad-right">
+                                <div class="face-buttons">
+                                    <div class="gamepad-button" data-button="3" data-name="triangle">△</div>
+                                    <div class="gamepad-button" data-button="2" data-name="square">□</div>
+                                    <div class="gamepad-button" data-button="1" data-name="circle">○</div>
+                                    <div class="gamepad-button" data-button="0" data-name="cross">×</div>
+                                </div>
+                            </div>
+                            
+                            <div class="shoulder-buttons">
+                                <div class="shoulder-left">
+                                    <div class="gamepad-button trigger" data-button="6" data-name="l2">L2</div>
+                                    <div class="gamepad-button" data-button="4" data-name="l1">L1</div>
+                                </div>
+                                <div class="shoulder-right">
+                                    <div class="gamepad-button trigger" data-button="7" data-name="r2">R2</div>
+                                    <div class="gamepad-button" data-button="5" data-name="r1">R1</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Independent siblings: Sticks, PS, Share, and Options buttons -->
+                            <div class="analog-stick left-stick" data-stick="left">
+                                <div class="stick-direction stick-up" data-direction="up" data-stick="left" data-stick-input="left-up">↑</div>
+                                <div class="stick-direction stick-down" data-direction="down" data-stick="left" data-stick-input="left-down">↓</div>
+                                <div class="stick-direction stick-left" data-direction="left" data-stick="left" data-stick-input="left-left">←</div>
+                                <div class="stick-direction stick-right" data-direction="right" data-stick="left" data-stick-input="left-right">→</div>
+                                <div class="stick-head"></div>
+                            </div>
+                            <div class="analog-stick right-stick" data-stick="right">
+                                <div class="stick-direction stick-up" data-direction="up" data-stick="right" data-stick-input="right-up">↑</div>
+                                <div class="stick-direction stick-down" data-direction="down" data-stick="right" data-stick-input="right-down">↓</div>
+                                <div class="stick-direction stick-left" data-direction="left" data-stick="right" data-stick-input="right-left">←</div>
+                                <div class="stick-direction stick-right" data-direction="right" data-stick="right" data-stick-input="right-right">→</div>
+                                <div class="stick-head"></div>
+                            </div>
+                            <div class="gamepad-button ps-button" data-button="16" data-name="ps">PS</div>
+                            <div class="gamepad-button share-button" data-button="8" data-name="share">Share</div>
+                            <div class="gamepad-button options-button" data-button="9" data-name="options">Options</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+            <!-- Right Panel: Sound Library & Configuration -->
+            <div class="right-panel">
+
+                <!-- Combo Configuration -->
+                <div class="combo-config panel">
+                    <h3>Combos</h3>
+                    <div class="combo-builder">
+                        <div class="combo-sequence" id="combo-sequence">
+                            <span class="placeholder">Press keys to build combo...</span>
+                        </div>
+                        <div class="combo-controls">
+                            <label>Timing (ms): <input type="number" id="combo-timing" value="1000" min="100" max="5000"></label>
+                            <button id="clear-combo">Clear</button>
+                            <button id="save-combo">Save Combo</button>
+                        </div>
+                    </div>
+                    <div class="combo-list" id="combo-list">
+                        <!-- Combos will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Connection Status -->
+                <div class="status panel">
+                    <h3>Status</h3>
+                    <div class="connection-status" id="connection-status">Connecting...</div>
+                    <div class="loading-progress" id="loading-progress" style="display: none;">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <div class="progress-text" id="progress-text">Loading sounds...</div>
+                    </div>
+                </div>
+
+                <!-- Sound Library -->
+                <div class="sound-library panel">
+                    <h3>Sound Library</h3>
+                    <div class="upload-section">
+                        <input type="file" id="sound-upload" accept="audio/*" multiple>
+                        <label for="sound-upload" class="upload-button">Upload Sounds</label>
+                        <button id="record-audio-btn" class="record-button">🎙️ Record Audio</button>
+                    </div>
+                    <div class="library-search">
+                        <input type="text" id="library-sound-search" placeholder="Search sounds..." class="sound-search-input">
+                    </div>
+                    <div class="sound-list" id="sound-list">
+                        <!-- Sounds will be populated here -->
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- Assignment Modal -->
+        <div id="assignment-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Assign Sound</h3>
+                    <button class="close-button" id="close-modal">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="assignment-target" id="assignment-target"></div>
+                    <div class="assignment-actions">
+                        <button id="clear-mapping-btn" class="clear-mapping-button">Clear Mapping</button>
+                    </div>
+                    <div class="sound-selection">
+                        <h4>Select Sound:</h4>
+                        <div class="sound-search">
+                            <input type="text" id="modal-sound-search" placeholder="Search sounds..." class="sound-search-input">
+                        </div>
+                        <div class="sound-grid-container">
+                            <div class="sound-grid" id="modal-sound-list">
+                                <!-- Sounds will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Layout Creation Modal -->
+        <div id="layout-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="layout-modal-title">Create New Layout</h3>
+                    <button class="close-button" id="close-layout-modal">×</button>
+                </div>
+                <div class="modal-body">
+                    <form id="layout-form">
+                        <div class="form-group">
+                            <label for="layout-name">Layout Name:</label>
+                            <input type="text" id="layout-name" name="name" placeholder="My Custom Layout" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="base-layout">Copy From:</label>
+                            <select id="base-layout" name="base_layout">
+                                <option value="">Start Empty</option>
+                            </select>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" id="cancel-layout">Cancel</button>
+                            <button type="submit" id="save-layout">Create Layout</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Layout Management Modal -->
+        <div id="layout-management-modal" class="modal">
+            <div class="modal-content large-modal">
+                <div class="modal-header">
+                    <h3>Layout Management</h3>
+                    <button class="close-button" id="close-layout-management-modal">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="layout-management">
+                        <div class="layout-actions">
+                            <button id="new-layout-btn" class="action-button new-layout">+ New Layout</button>
+                            <button id="duplicate-layout-btn" class="action-button duplicate-layout">Duplicate Current</button>
+                        </div>
+                        <div class="layout-list" id="layout-list">
+                            <!-- Layouts will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recording Modal -->
+        <div id="recording-modal" class="modal">
+            <div class="modal-content recording-modal-content">
+                <div class="modal-header">
+                    <h3>🎙️ Record Audio</h3>
+                    <button class="close-button" id="close-recording-modal">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="record-container">
+                        <div class="record-left-panel">
+                            <div class="record-controls panel">
+                                <div class="record-buttons">
+                                    <button id="record-toggle-btn" class="record-btn toggle">🎙️ Start Recording</button>
+                                    <button id="clear-record-btn" class="record-btn clear" disabled>Clear</button>
+                                </div>
+                                <div class="record-status" id="record-status">
+                                    <div class="status-indicator" id="status-indicator"></div>
+                                    <span id="status-text">Ready to record</span>
+                                    <span id="record-timer">00:00</span>
+                                </div>
+                            </div>
+
+                            <div class="playback-controls panel" id="playback-panel" style="display: none;">
+                                <h4>🎵 Playback & Trim</h4>
+                                <div class="audio-controls">
+                                    <button id="play-btn" class="control-btn play">▶ Play</button>
+                                    <button id="pause-btn" class="control-btn pause" disabled>⏸ Pause</button>
+                                    <button id="stop-playback-btn" class="control-btn stop">⏹ Stop</button>
+                                </div>
+                                <div class="trim-controls">
+                                    <label>Start Time: <span id="start-time-display">0.00s</span></label>
+                                    <input type="range" id="start-trim" class="trim-slider" min="0" max="100" value="0">
+                                    <label>End Time: <span id="end-time-display">0.00s</span></label>
+                                    <input type="range" id="end-trim" class="trim-slider" min="0" max="100" value="100">
+                                </div>
+                                <div class="trim-info">
+                                    <span>Trimmed Duration: <span id="trim-duration">0.00s</span></span>
+                                </div>
+                            </div>
+
+                            <div class="save-controls panel" id="save-panel" style="display: none;">
+                                <h4>💾 Save Audio</h4>
+                                <div class="save-form">
+                                    <label for="audio-name">Audio Name:</label>
+                                    <input type="text" id="audio-name" placeholder="My Recording" maxlength="50">
+                                    <button id="save-audio-btn" class="save-btn">Save to Library</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="record-right-panel">
+                            <div class="waveform-container panel">
+                                <h4>📊 Waveform</h4>
+                                <div class="waveform-display" id="waveform-display">
+                                    <canvas id="waveform-canvas" width="600" height="150"></canvas>
+                                    <div class="trim-markers" id="trim-markers">
+                                        <div class="trim-marker start" id="start-marker"></div>
+                                        <div class="trim-marker end" id="end-marker"></div>
+                                        <div class="playback-cursor" id="playback-cursor"></div>
+                                    </div>
+                                    <div class="waveform-placeholder" id="waveform-placeholder">
+                                        Record audio to see waveform visualization
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="recording-info panel">
+                                <h4>📋 Recording Info</h4>
+                                <div class="info-grid">
+                                    <div class="info-item">
+                                        <label>Duration:</label>
+                                        <span id="total-duration">--</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <label>Sample Rate:</label>
+                                        <span id="sample-rate">--</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <label>Channels:</label>
+                                        <span id="channels">--</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <label>Format:</label>
+                                        <span id="audio-format">--</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Independent toast for save status -->
+                    <div class="recording-toast" id="recording-toast" style="display: none;">
+                        <div class="toast-content" id="save-status"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Edit Combo Modal -->
+        <div id="edit-combo-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Edit Combo</h3>
+                    <button class="close-button" id="close-edit-combo-modal">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="combo-display">
+                        <h4>Combo Sequence:</h4>
+                        <div class="combo-sequence-display" id="edit-combo-sequence"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-combo-timing">Timing (ms):</label>
+                        <input type="number" id="edit-combo-timing" min="100" max="5000" value="1000">
+                    </div>
+                    <div class="sound-selection">
+                        <h4>Assigned Sound:</h4>
+                        <div class="sound-search">
+                            <input type="text" id="edit-combo-sound-search" placeholder="Search sounds..." class="sound-search-input">
+                        </div>
+                        <div class="sound-grid-container">
+                            <div class="sound-grid" id="edit-combo-sound-list">
+                                <!-- Sounds will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" id="cancel-edit-combo">Cancel</button>
+                        <button type="button" id="save-edit-combo">Save Changes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Edit Sound Modal -->
+        <div id="edit-sound-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Edit Sound Name</h3>
+                    <button class="close-button" id="close-edit-sound-modal">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="edit-sound-name">Sound Name:</label>
+                        <input type="text" id="edit-sound-name" placeholder="Enter sound name" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" id="cancel-edit-sound">Cancel</button>
+                        <button type="button" id="save-edit-sound">Save Changes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Global tooltip container -->
+    <div id="global-tooltip" class="global-tooltip"></div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>

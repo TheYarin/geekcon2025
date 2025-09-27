@@ -1,0 +1,115 @@
+{
+  "layouts": [
+    {
+      "id": "default-layout",
+      "name": "Default Layout",
+      "keyboard_mapping": {
+        "base": {
+          "ArrowRight": "cc525fe7-0f98-4106-af00-3bce09447816",
+          "ArrowLeft": "62059753-cbe7-4823-9544-0a953188f29a",
+          "Space": "d8f3594d-c606-45bd-8c0c-2e1b992bda2d",
+          "ArrowUp": "46912db1-b716-4ba6-a27c-9d0e9029316d",
+          "ArrowDown": "a134edf7-fb1a-4a9f-aea7-6b1140678860"
+        },
+        "ctrl": {},
+        "shift": {},
+        "ctrl_shift": {}
+      },
+      "gamepad_mapping": {
+        "base": {
+          "0": "69cde479-886d-412f-8f2d-d7f67388ab6b",
+          "14": "62059753-cbe7-4823-9544-0a953188f29a",
+          "15": "cc525fe7-0f98-4106-af00-3bce09447816"
+        },
+        "ctrl": {},
+        "shift": {},
+        "ctrl_shift": {}
+      },
+      "created_at": "2025-09-18T15:49:27.570Z",
+      "updated_at": "2025-09-19T11:38:47.063Z",
+      "stick_mapping": {
+        "base": {
+          "right-right": "cc525fe7-0f98-4106-af00-3bce09447816"
+        }
+      }
+    },
+    {
+      "id": "174ea0c8-1057-415c-9cea-60cd7a68b9f4",
+      "name": "Zoger Layout",
+      "keyboard_mapping": {
+        "base": {
+          "ArrowLeft": "62059753-cbe7-4823-9544-0a953188f29a",
+          "ArrowRight": "cc525fe7-0f98-4106-af00-3bce09447816"
+        },
+        "ctrl": {},
+        "shift": {},
+        "ctrl_shift": {}
+      },
+      "gamepad_mapping": {
+        "base": {},
+        "ctrl": {},
+        "shift": {},
+        "ctrl_shift": {}
+      },
+      "created_at": "2025-09-18T20:58:04.498Z",
+      "updated_at": "2025-09-18T22:01:11.391Z",
+      "stick_mapping": {
+        "base": {}
+      }
+    },
+    {
+      "id": "0dda6878-0a4e-491f-8c24-a1ae2ae546ea",
+      "name": "basic movement",
+      "keyboard_mapping": {
+        "base": {
+          "ArrowRight": "98753bc8-3199-4379-909c-4b1f2d6aa7ae",
+          "ArrowLeft": "0d654d66-03d9-4e2d-9a1e-bb0e2555f0f6",
+          "Space": "d8f3594d-c606-45bd-8c0c-2e1b992bda2d",
+          "ArrowUp": "dab4a479-9cb1-4b9e-b87c-b9a98ac5698b",
+          "ArrowDown": "a11ba3cd-ef26-4950-a7fa-7007f04f1ed3",
+          "KeyW": "0e167f27-ba44-4304-8a63-2fc78a4c46bb",
+          "KeyS": "579367ed-6e7c-4ffa-b332-7f378e326d26",
+          "KeyA": "62059753-cbe7-4823-9544-0a953188f29a",
+          "KeyD": "cc525fe7-0f98-4106-af00-3bce09447816",
+          "KeyT": "c267ec90-5088-4f6c-88cc-a0d9e053457d",
+          "ControlLeft": "6898caca-2d4f-460b-a957-29460dec8a7e",
+          "Minus": "b95bc657-a79e-4ffe-87e8-bf64d3b53eac",
+          "Equal": "d95e1be1-d669-4afd-a46c-70466281c3f6",
+          "KeyR": "2e32a2a4-ce5c-4f3f-adca-2bab727bb9ef"
+        },
+        "ctrl": {},
+        "shift": {},
+        "ctrl_shift": {}
+      },
+      "gamepad_mapping": {
+        "base": {
+          "0": "d8f3594d-c606-45bd-8c0c-2e1b992bda2d",
+          "1": "6a1b2777-abff-46a7-aa7a-75cb7c6db157",
+          "2": "f64d7f13-bd3e-402a-8643-3a4b183a0a15",
+          "3": "c267ec90-5088-4f6c-88cc-a0d9e053457d",
+          "6": "3ba22593-bedd-4642-b75b-a98b6df99a77",
+          "7": "ad9a2c80-6d3c-4e94-8a51-3c8e45e45755",
+          "12": "d95e1be1-d669-4afd-a46c-70466281c3f6",
+          "13": "b95bc657-a79e-4ffe-87e8-bf64d3b53eac"
+        },
+        "ctrl": {},
+        "shift": {},
+        "ctrl_shift": {}
+      },
+      "stick_mapping": {
+        "base": {
+          "right-right": "98753bc8-3199-4379-909c-4b1f2d6aa7ae",
+          "right-left": "0d654d66-03d9-4e2d-9a1e-bb0e2555f0f6",
+          "right-up": "dab4a479-9cb1-4b9e-b87c-b9a98ac5698b",
+          "right-down": "a11ba3cd-ef26-4950-a7fa-7007f04f1ed3",
+          "left-up": "0e167f27-ba44-4304-8a63-2fc78a4c46bb",
+          "left-down": "579367ed-6e7c-4ffa-b332-7f378e326d26",
+          "left-left": "62059753-cbe7-4823-9544-0a953188f29a",
+          "left-right": "cc525fe7-0f98-4106-af00-3bce09447816"
+        }
+      },
+      "created_at": "2025-09-19T11:40:26.672Z",
+      "updated_at": "2025-09-20T11:38:16.127Z"
+    }
+  ]
+}
